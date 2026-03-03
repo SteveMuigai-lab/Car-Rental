@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Savannah Classic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <i>🏎️</i>
+      <span>Savannah Classic<span><small>Rentals · Kenya</small></span></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Fleet</a></li>
+        <li><a href="#">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Classic Safari Style</h1>
+    <p>📍 Nairobi · Mombasa · Maasai Mara</p>
+    <button class="cta-btn" id="heroExploreBtn">Explore classics 🇰🇪</button>
+  </div>
+</section>
+
+<main class="container">
+
+  <h2 class="section-title">🏁 iconic Kenyan fleet</h2>
+
+  <div class="car-grid" id="carGrid">
+    <div class="car-card" data-model="Land Rover Series III">
+      <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=870&q=80" alt="VW Beetle" loading="lazy">
+      <div class="car-details">
+        <h3>Land Rover Series III</h3>
+        <div class="origin">🇰🇪 Nairobi built · 1978</div>
+        <p>Open roof · safari green · 5 seats</p>
+        <div class="price">KSh 14,500 <span>/ day</span></div>
+        <button class="btn-book" data-car="land">📅 book this</button>
+      </div>
+    </div>
+    <div class="car-card" data-model="Peugeot 504">
+        <img src="img/images.jpg"" Peugeot 504 Coupé alt="">
+        <h3>Peugeot 504 Coupé</h3>
+        <div class="origin">🇫🇷 French classic · 1987</div>
+        <p>Leather interior · vintage AC</p>
+        <div class="price">KSh 9,900 <span>/ day</span></div>
+        <button class="btn-book" data-car="peugeot">📅 book this</button>
+      </div>
+    </div>
+    <div class="car-card" data-model="Ford Mustang">
+      <img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=870&q=80" alt="Mustang" loading="lazy">
+      <div class="car-details">
+        <h3>Ford Mustang GT</h3>
+        <div class="origin">🇺🇸 American muscle · 1989</div>
+        <p>Convertible · V8 · head-turner</p>
+        <div class="price">KSh 22,000 <span>/ day</span></div>
+        <button class="btn-book" data-car="mustang">📅 book this</button>
+      </div>
+    </div>
+    <div class="car-card" data-model="MAZDA cx-5">
+      <img src="img/image.jpg" alt="">
+      <div class="car-details">
+        <h3>Mazda CX-5</h3>
+        <div class="origin">🇩🇪 German · 2025</div>
+        <p>Sunroof · beach edition</p>
+        <div class="price">KSh 15,000 <span>/ day</span></div>
+        <button class="btn-book" data-car="Mazda CX-5">📅 book this</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="booking-panel" id="bookingWidget">
+    <h2><span>🚗</span> instant classic booking <span>🔑</span></h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Your name</label>
+        <input type="text" id="userName" placeholder="e.g., Stephen" value="Stephen" inputmode="text">
+      </div>
+      <div class="form-group">
+        <label>Pickup (city)</label>
+        <select id="pickupCity">
+          <option>Nairobi</option>
+          <option>Mombasa</option>
+          <option>Kisumu</option>
+          <option>Maasai Mara</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Classic model</label>
+        <select id="carSelect">
+          <option value="Land Rover Series III">Land Rover Series III</option>
+          <option value="Peugeot 504 Coupé">Peugeot 504 Coupé</option>
+          <option value="Ford Mustang GT">Ford Mustang GT</option>
+          <option value="Mazda CX-5">Mazda CX-5</option>
+        </select>
+      </div>
+    </div>
+    <button class="submit-book" id="finalBookBtn">✔️ book classic now</button>
+    <div id="liveMessage"></div>
+  </div>
+
+ 
+  <div class="contact-section" id="contact">
+    <h2><span>📞</span> contact us directly <span>💬</span></h2>
+    <div class="contact-flex">
+      
+      <div class="contact-card">
+        <i>📱</i>
+        <h3>WhatsApp</h3>
+        <p>+254 745246950</p>
+        <a href="https://wa.me/254712345678?text=Hello%20Savannah%20Classic%2C%20I'm%20interested%20in%20a%20classic%20car!" target="_blank" rel="noopener noreferrer">
+          <button>Chat on WhatsApp</button>
+        </a>
+      </div>
+     
+      <div class="contact-card">
+        <i>📞</i>
+        <h3>Call / SMS</h3>
+        <p>+254 745246950</p>
+        <a href="tel:+254745246950">
+          <button style="background: var(--earth-red);">Call now</button>
+        </a>
+      </div>
+    </div>
+    <div class="contact-note">
+      ⏱️ 24/7 support · speak to a classic car expert
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature-item"><i>🛣️</i><h4>No deposit</h4><p>Kenyan residents</p></div>
+    <div class="feature-item"><i>⛽</i><h4>Full insurance</h4><p>comprehensive</p></div>
+    <div class="feature-item"><i>🧭</i><h4>Roadside safari</h4><p>24/7 support</p></div>
+    <div class="feature-item"><i>🌍</i><h4>Cross-border</h4><p>Uganda, Tanzania</p></div>
+  </div>
+
+<footer>
+  <p>© 2026 Savannah Classic Rentals Kenya · vintage wheels for modern explorers</p>
+  <p>📍 Babadogo, Nairobi · 📞 +254 745 246 950 (WhatsApp) · +254 745 246 950</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
